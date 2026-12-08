@@ -1,0 +1,51 @@
+1:"$Sreact.fragment"
+3:"/092phone-demo/_next/static/chunks/1m44axehaxqpf.js"
+4:"/092phone-demo/_next/static/chunks/419ay_nxp0ghi.js"
+5:"/092phone-demo/_next/static/chunks/2vkypwnudx135.js"
+6:"/092phone-demo/_next/static/chunks/3hs-q3rhzi0rw.js"
+7:I[22016,["$3","$4","$5","$6"],""]
+8:I[5014,["$3","$4","$5","$6"],"default"]
+9:I[15939,["$3","$4"],"Nav"]
+a:I[27039,["$3","$4"],"NavegacaoAncora"]
+b:"/092phone-demo/_next/static/chunks/3qfy96eoyh-ek.js"
+c:I[39756,["$b"],"default"]
+d:I[37457,["$b"],"default"]
+:HL["/092phone-demo/_next/static/chunks/01awp5u6qh7xe.css","style"]
+2:T46c,(function(){
+var d=document.documentElement,iniciou=false,terminou=false;
+function terminar(){
+if(terminou)return;terminou=true;d.dataset.intro="off";
+window.dispatchEvent(new Event("092phone:intro-fim"));
+}
+function sair(){
+if(terminou)return;d.dataset.intro="fim";
+var el=document.getElementById("gn-intro");
+if(el)el.addEventListener("animationend",function fim(e){
+if(e.target===el&&e.animationName==="intro-sair"){el.removeEventListener("animationend",fim);terminar();}
+});
+setTimeout(terminar,650);
+}
+function iniciar(){
+if(iniciou||terminou)return;iniciou=true;
+requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(sair,2100);});});
+}
+try{
+var q=new URLSearchParams(location.search);
+if(location.pathname!=="/092phone-demo/"||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+if(!q.has("intro")&&sessionStorage.getItem("092phoneIntro_v4"))return;
+sessionStorage.setItem("092phoneIntro_v4","1");
+d.dataset.intro="on";
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",iniciar,{once:true});else iniciar();
+setTimeout(terminar,6000);
+}catch(e){terminar();}})();13:X
+0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/092phone-demo/_next/static/chunks/01awp5u6qh7xe.css","precedence":"next"}],["$","script","script-0",{"src":"/092phone-demo/_next/static/chunks/1m44axehaxqpf.js","async":true}],["$","script","script-1",{"src":"/092phone-demo/_next/static/chunks/419ay_nxp0ghi.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"PCOlzq_variable","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex min-h-dvh flex-col","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","a",null,{"href":"#conteudo","className":"sr-only z-[100] rounded-full bg-tinta px-4 py-2 text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3","children":"Pular para o conteúdo"}],["$","div",null,{"id":"inicio","className":"faixa-092","children":["$","div",null,{"className":"wrap","children":[["$","span",null,{"children":"MANAUS, AMAZONAS"}],["$","span",null,{"children":"Uma nova marca. A mesma paixão por tecnologia."}],["$","$L7",null,{"href":"/#vitrine","children":["Encontre o seu próximo iPhone ",["$","$L8",null,{"icon":{"name":"arrow-up-right","size":24,"node":[["path",{"d":"M7 7h10v10","key":"1tivn9"}],["path",{"d":"M7 17 17 7","key":"1vkiza"}]]},"size":13}]]}]]}]}],["$","$L9",null,{}],["$","$La",null,{}],["$","main",null,{"id":"conteudo","className":"flex-1","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","section",null,{"className":"wrap flex flex-col items-center py-24 text-center","children":[["$","svg",null,{"aria-hidden":true,"viewBox":"0 0 42 60","className":"w-16","fill":"none","children":[["$","rect",null,{"x":"3","y":"3","width":"36","height":"54","rx":"10","stroke":"currentColor","strokeWidth":"3"}],["$","path",null,{"d":"M17 9h8","stroke":"currentColor","strokeWidth":"3","strokeLinecap":"round"}]]}],["$","span",null,{"className":"eyebrow mt-8","children":"Erro 404"}],["$","h1",null,{"className":"mt-3 text-[clamp(32px,4vw,48px)] leading-[1.05] font-extrabold tracking-titulo","children":"Essa página saiu da vitrine."}],["$","p",null,{"className":"mt-3 max-w-md text-suave","children":"Pode ser um aparelho que já foi vendido ou um link antigo. Dá uma olhada no que chegou essa semana."}],["$","div",null,{"className":"mt-8 flex flex-wrap justify-center gap-2.5","children":[["$","$L7",null,{"href":"/estoque","className":"btn btn-tinta","children":["Ver estoque ",["$","$L8",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-[18px]","aria-hidden":true}]]}],["$","a",null,{"href":"https://wa.me/5592991150497?text=Ol%C3%A1%2C%20092Phone!%20Estou%20procurando%20um%20aparelho.","target":"_blank","rel":"noopener noreferrer","className":"btn btn-linha  ","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"currentColor","stroke":"none","className":"block shrink-0 size-[19px]","aria-hidden":true,"children":"$Le"}],"Perguntar","$Lf"]}]]}]]}],[]]}]}],"$L10","$L11"]}]}]]}],"p":"$@12","v":null,"s":"$13"}}},"a":"$@14","u":"$@15","b":"VJUh48Qjui3yKLF7B5_LB"}
+17:I[5500,["$3","$4"],"Image"]
+16:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Ze:["$","path",null,{"d":"$16"}]
+f:["$","span",null,{"className":"sr-only","children":" (abre o WhatsApp)"}]
+10:["$","footer",null,{"className":"rodape-092 rodape-central","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"rodape-marca","children":[["$","$L7",null,{"href":"/#inicio","aria-label":"092Phone — início","className":"marca-092 ","children":["$","$L17",null,{"src":"/092phone-demo/marca/logo-0.png","alt":"092Phone","width":496,"height":221,"priority":true}]}],["$","p",null,{"children":["Seu próximo iPhone.",["$","br",null,{}],["$","em",null,{"children":"Seu novo capítulo."}]]}]]}],["$","div",null,{"className":"rodape-contatos","children":[["$","a",null,{"href":"https://www.instagram.com/092phone/","target":"_blank","rel":"noopener noreferrer","children":["@","092phone",["$","$L8",null,{"icon":"$0:t:t:d:r:props:children:1:props:children:props:children:2:props:children:props:children:2:props:children:1:props:icon","size":15,"aria-hidden":true}]]}],["$","span",null,{"aria-hidden":true}],["$","a",null,{"href":"https://wa.me/5592991150497?text=Ol%C3%A1%2C%20092Phone!","target":"_blank","rel":"noopener noreferrer","children":["(92) 99115-0497",["$","$L8",null,{"icon":"$0:t:t:d:r:props:children:1:props:children:props:children:2:props:children:props:children:2:props:children:1:props:icon","size":15,"aria-hidden":true}]]}]]}],["$","div",null,{"className":"rodape-legal","children":[["$","span",null,{"children":"© 2026 092Phone · Manaus, AM"}],["$","span",null,{"children":"Preços e disponibilidade sujeitos à confirmação."}]]}]]}]}]
+18:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z11:["$","a",null,{"href":"https://wa.me/5592991150497?text=Ol%C3%A1%2C%20092Phone!%20Vim%20pelo%20site.","target":"_blank","rel":"noopener noreferrer","aria-label":"Chamar a 092Phone no WhatsApp","className":"fixed right-[18px] bottom-[18px] z-40 flex size-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-[0_14px_30px_-10px_rgba(37,211,102,0.7)] transition-transform hover:scale-105 sm:right-[22px] sm:bottom-[22px] sm:size-[58px]","children":["$","svg",null,{"viewBox":"0 0 24 24","fill":"currentColor","stroke":"none","className":"block shrink-0 size-7","aria-hidden":true,"children":["$","path",null,{"d":"$18"}]}]}]
+13:300
+15:true
+13:C
+14:0
+12:"$undefined"
